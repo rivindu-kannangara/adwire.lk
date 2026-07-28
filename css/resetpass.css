@@ -1,0 +1,72 @@
+.container {
+     margin: 80px auto;
+     padding: 20px;
+     top: 9rem;
+     position: relative;
+     background: #ffffff;
+     border-radius: 8px;
+     width: 50%;
+    font-family: "Kanit", sans-serif;
+     box-shadow: 0 0 10px rgba(0,0,0,0.1);
+ }
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Kanit", sans-serif;
+}
+p {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Kanit", sans-serif;
+}
+input[type=text], input[type=password] {
+     width: 100%;
+     padding: 4px;
+     margin: 8px 0;
+     border: 1px solid rgb(218, 217, 217);
+     border-radius: 5px;
+ }
+ label{
+    font-family: "Kanit", sans-serif;
+ }
+ .fa-solid{
+    color: orange;
+ }
+.resetbtn {
+     padding: 10px 20px;
+     background-image:linear-gradient(rgb(255, 162, 0),rgb(255, 140, 0));
+     color: white;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+ }
+.error {
+     color: red;
+ }
+.success {
+     color: green;
+ }
+
+ @media screen and (max-width:700px){
+.container {
+     width: 70%;
+ }
+}
+
+ @media screen and (max-width:500px){
+.container {
+     width: 90%;
+ }
+ h2 {
+    font-size: 21px;
+}
+
+}
+
+ @media screen and (max-width:330px){
+.container {
+     width: 95%;
+ }
+}

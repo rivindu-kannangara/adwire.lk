@@ -1,0 +1,258 @@
+.dataform{
+    background-color: rgba(228, 234, 234, 0.242);
+    color: rgb(0, 0, 0);
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px 50px;
+    top: 4.5rem;
+    font-family: "Kanit", sans-serif;
+
+}
+
+.dark .dataform{
+    color: rgb(255, 255, 255);
+}
+
+.requiredmsg{
+    color:red;
+    font-size: 14px;
+}
+
+.requiredmsg i{
+    color:red;
+    font-size: 8px;
+    position: relative;
+    top: -2px;
+    padding: 0px 4px;
+}
+
+.formheader{
+    display: inline-flex;
+    padding: 15px 0px;
+}
+#imageContainer{
+    position: relative;
+    top: 0.8rem;
+}
+
+#image-preview-container {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+}
+#image-preview {
+    display: flex;
+    gap: 10px;
+}
+.image-preview-item {
+    position: relative;
+    display: inline-block;
+}
+.image-preview-item img, #currentImage {
+    width: 120px;
+    height: 120px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.remove-btn {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    border: none;
+    width: 20px;
+    height: 20px;
+    font-size: 14px;
+    text-align: center;
+    line-height: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.emojionearea, 
+.emojionearea.form-control, 
+.emojionearea .emojionearea-editor {
+    border: 1px solid #4d4d4d3e !important;
+    outline: none !important;
+    border-radius: 6px;
+    box-shadow: none !important;
+}
+
+/* Remove focus border */
+.emojionearea.focused {
+    border:  1px solid #4d4d4d98 !important;
+    outline: none !important;
+}
+
+#updatebutton{
+    background-image:linear-gradient(rgb(255, 162, 0),rgb(255, 140, 0));
+    position: relative;
+    color: white;
+    border: none;
+    padding: 12px 12px;
+    border-radius: 5px;
+}
+
+
+.existing-tags-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.tag-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: #f0f0f0;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.tag-checkbox:hover {
+    background: #e0e7ff;
+}
+
+.tag-checkbox input {
+    accent-color: #0d6efd; /* checkbox color */
+    transform: scale(1.2);
+}
+
+/* ===== Manual Tag Input Section ===== */
+.tag-input-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    min-height: 50px;
+    background: #fff;
+    transition: border-color 0.3s ease;
+}
+
+.tag-input-box:focus-within {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+#tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.tag:hover {
+    background-color: #0b5ed7;
+}
+
+.tag .remove {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.tag .remove:hover {
+    transform: scale(1.2);
+    color: #ffdddd;
+}
+
+/* ===== Input Field Styling ===== */
+#tag-input {
+    flex: 1;
+    min-width: 150px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 6px 4px;
+}
+
+/* ===== Scrollbar Styling for Existing Tags ===== */
+.existing-tags-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.existing-tags-box::-webkit-scrollbar-thumb {
+    background-color: #c0c0c0;
+    border-radius: 3px;
+}
+
+.existing-tags-box::-webkit-scrollbar-thumb:hover {
+    background-color: #a0a0a0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .existing-tags-box, .tag-input-box {
+        padding: 8px;
+        gap: 6px;
+    }
+    .tag, .tag-checkbox {
+        font-size: 13px;
+        padding: 5px 8px;
+    }
+}
+
+
+
+@media (min-width: 2200px) {
+  
+.dataform{
+    top: 8.3rem;
+}
+
+.image-preview-item img{
+    width: 170px;
+    height: 170px;
+    padding: 6px 9px;
+}
+#currentImage{
+        width: 170px;
+    height: 170px;
+}
+
+.remove-btn {
+    width: 25px;
+    height: 25px;
+}
+label{
+    font-size: 23px;
+}
+.form-control{
+    padding: 16px 0px;
+        font-size: 20px;
+
+}
+#date{
+    font-size: 30px;
+}
+}

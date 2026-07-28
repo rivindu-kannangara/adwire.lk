@@ -1,0 +1,119 @@
+{
+    "batch_size": 1000,
+    "tables": [
+        {
+            "name": "accessory",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": false,
+            "image_columns": ["accessory_ad_thumnail_image", "accessory_ad_images"]
+        },
+        {
+            "name": "agriculture",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "batch_size": 5000,
+            "image_columns": ["agriculture_ad_thumnail_image", "agriculture_ad_images"]
+        },
+        {
+            "name": "allads",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": []
+        },
+        {
+            "name": "education",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": false,
+            "image_columns": ["education_ad_thumnail_image", "education_ad_images"]
+        },
+        {
+            "name": "electric",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "batch_size": 5000,
+            "image_columns": ["electric_ad_thumnail_image", "electric_ad_images"]
+        },
+        {
+            "name": "entertainment",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": ["entertainment_ad_thumnail_image", "entertainment_ad_images"]
+        },
+        {
+            "name": "fashion",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": false,
+            "image_columns": ["fashion_ad_thumnail_image", "fashion_ad_images"]
+        },
+       
+        {
+            "name": "job",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": false,
+            "image_columns": ["job_ad_images"]
+        },
+        {
+            "name": "other",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "batch_size": 5000,
+            "image_columns": ["other_ad_thumnail_image", "other_ad_images"]
+        },
+        {
+            "name": "pet",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": ["pet_ad_thumnail_image", "pet_ad_images"]
+        },
+        {
+            "name": "property",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": false,
+            "image_columns": ["property_ad_thumnail_image", "property_ad_images"]
+        },
+        {
+            "name": "service",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "batch_size": 5000,
+            "image_columns": ["service_ad_thumnail_image", "service_ad_images"]
+        },
+        {
+            "name": "vehicle",
+            "expiry_column": "date_of_exp",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": ["vehicle_ad_thumnail_image", "vehicle_ad_images"]
+        },{
+            "name": "featured_ad",
+            "expiry_column": "featured_ad_end_date",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": []
+        },{
+            "name": "top_ad",
+            "expiry_column": "top_ad_end_date",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": []
+        },{
+            "name": "urgent_ad",
+            "expiry_column": "urgent_ad_end_date",
+            "condition": "< NOW()",
+            "batch_delete": true,
+            "image_columns": []
+        }
+    ]
+}

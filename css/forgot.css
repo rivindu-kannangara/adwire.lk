@@ -1,0 +1,95 @@
+.forgotpasscontainer {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    width: 50%;
+    position: relative;
+    top: 10rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Kanit", sans-serif;
+}
+.error {
+    color: #d9534f;
+    background-color: #f2dede;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #ebccd1;
+}
+.success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #d6e9c6;
+}
+.forgotform {
+    display: flex;
+    flex-direction: column;
+}
+.forgotemail[type="email"] {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.otpbtn {
+    background-image:linear-gradient(rgb(255, 162, 0),rgb(255, 140, 0));
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+.otpbtn:hover {
+    background-color: #ff9100ff;
+}
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+.login-link a {
+    color: #ff7300;
+    text-decoration: none;
+}
+
+@media screen and (max-width:900px){
+    .forgotpasscontainer {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    width: 90%;
+
+}
+}
+
+@media screen and (max-width:400px){
+  .forgotpasscontainer {
+    width: 95%;
+}
+.otpbtn {
+    padding: 12px;
+    font-size: 13px;
+}
+h2{
+    font-size: 20px;
+}
+.login-link{
+    font-size: 13px;
+}
+.forgotpasscontainer ::placeholder{
+    font-size: 13px;
+}
+}

@@ -1,0 +1,163 @@
+footer{
+   
+    top: 10rem;
+    position: relative;
+    
+}
+
+footer .table-responsive {
+    overflow-x: auto; /* Enable horizontal scroll */
+  
+}
+
+footer table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(32, 31, 31);
+}
+footer td {
+    padding: 12px;
+    border: 0px solid #ffffff;
+    text-align: left;
+    color: antiquewhite;
+}
+
+footer td img {
+    width: 100px;
+    position: relative;
+
+}
+.footername{
+    width: 100%;
+}
+footer td p {
+
+    position: relative;
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    font-family: "Tilt Warp", serif;
+}
+
+footer th  {
+    position: relative;
+    color: rgb(255, 255, 255);
+    font-family: "Tilt Warp", serif;
+}
+
+footer td hr {
+    width: 100%;
+    position: relative;
+    color: rgb(255, 1, 1);
+    font-weight: 200;
+
+}
+.tableheadlist{
+    width: 40%;
+    background-color: none;
+}
+.navlist{
+    width: 40%;    
+  
+}
+
+.navlist th{
+    font-size: 17px;
+    padding: 0px 16px;
+
+}
+
+.webupdate{
+    font-size: 12px;
+}
+@media screen and (max-width: 900px) {
+    footer td img {
+        width: 60px;
+    
+    }
+    footer td p {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+   
+   footer{
+top: 90px;
+   }
+ thead, tbody, td, tr {
+        display: block; /* Make everything block elements */
+
+    }
+    .navlist{
+        left: 80%;
+        position: relative;
+    }
+
+    .navlist th {
+      font-size: 15px;
+      width: 100%;
+    }
+    .navlist td {
+        display: inline;
+        padding: 0px 24px;
+        font-size: 15px;
+    }
+
+    .tablehead{
+        width: 50%;
+        left: 40%;
+        font-size: 15px;
+        position: relative;
+        
+    }
+
+    .footdata{
+      display: flex;
+      
+
+    }
+    .footdatalist{
+        
+        left: 23%;
+        font-size: 17px;
+    }
+    
+    thead {
+        display: none; /* Hide the header */
+    }
+
+    footer tr {
+        margin-bottom: 10px; /* Space between rows */
+    }
+
+    footer td {
+       /* Space for pseudo-element */
+        position: relative;  
+    }
+
+    footer td::before {
+        content: attr(data-label); /* Use data-label attribute for labels */
+        position: absolute;
+        left: 10px;
+        width: 45%; /* Adjust as needed */
+      
+        font-weight: bold;
+    }
+    .mapouter{
+        left: 5%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    footer td img {
+        width: 40px;
+    
+    }
+    footer td p {
+        font-size: 23px;
+    }
+    .navlist{
+        left: 70%;
+        position: relative;
+    }
+}

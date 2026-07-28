@@ -1,0 +1,33 @@
+
+
+h1{
+    top: 6rem;
+    position: relative;
+    font-family: "Tilt Warp", serif;
+
+}
+
+.linkslist{
+    position: relative;
+    top: 10rem;
+    text-align: center;
+    width: 60%;
+    border: 1px ;
+    border-radius: 7px;
+    background-color: rgba(181, 176, 174, 0.879);
+}
+
+.linkslist .links{
+    padding: 16px 21px;
+}
+
+.linkslist .links a{
+    background-color: rgba(0, 0, 0, 0.737);
+    position: relative; 
+    padding: 9px 200px;
+    border: 1px ;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

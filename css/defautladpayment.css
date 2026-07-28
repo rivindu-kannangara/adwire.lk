@@ -1,0 +1,56 @@
+.checkout-container { 
+    max-width: 1000px; 
+    margin: auto; 
+    background-color: #fff; 
+    padding: 30px; 
+    border-radius: 12px; 
+    position: relative; 
+    top: 7rem;    
+    font-family: "Kanit", sans-serif;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+}
+h2 { 
+    margin-bottom: 20px; 
+    color: #333; 
+}
+.row { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+}
+.column { 
+    flex: 1; 
+    min-width: 280px; 
+}
+.order-summary { 
+    background-color: #f9f9f9; 
+    padding: 20px; 
+    border-radius: 8px; 
+}
+.summary-item { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 10px; 
+}
+.total { 
+    font-weight: bold; 
+    font-size: 18px; 
+    border-top: 1px solid #ccc; 
+    padding-top: 10px; 
+}
+.paymentsubmit { 
+background-image:linear-gradient(rgb(255, 162, 0),rgb(255, 140, 0));
+    color: white; 
+    padding: 14px; 
+    border: none; 
+    width: 100%; 
+    border-radius: 8px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    margin-top: 10px; 
+}
+@media (max-width: 768px) { 
+    .row { 
+        flex-direction: column; 
+    } }

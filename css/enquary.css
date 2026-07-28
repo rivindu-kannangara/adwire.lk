@@ -1,0 +1,19 @@
+.card-body{
+    position: relative;
+    top: 4.4rem;
+}
+
+.enquarydata{
+    padding: 4px 10px;
+}
+
+#enquarydata{
+    margin: 0px 5px;
+}
+
+.dark .enquarydata{
+    color: white;
+}
+#submitbtn{
+    margin: 12px 5px;
+}

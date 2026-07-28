@@ -1,0 +1,53 @@
+.knolagebase{
+    position: relative;
+    display: block;
+    top: 5rem;
+    padding: 0px 10px;
+}
+
+.topic{
+    color: #030303c4;
+    font-size: 23px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    text-decoration: underline;
+    padding: 12px 0px;
+}
+
+.dark .topic, .dark .content{
+    color: #ffffffc4;
+}
+.sublist{
+    padding: 5px 10px;
+    list-style: disc;
+}
+
+@media screen and (min-width: 2000px) {
+  .knolagebase{
+    top: 10rem;
+}
+.topic{
+    font-size: 34px;
+}
+.content{
+    font-size: 28px;
+}
+}
+
+@media screen and (max-width: 768px) {
+   .topic{
+       font-size: 20px;
+   }
+    b{
+    font-size: 14px;
+   }
+}
+
+@media screen and (max-width: 400px) {
+   .topic{
+       font-size: 17px;
+   }
+   b{
+    font-size: 14px;
+   }
+}

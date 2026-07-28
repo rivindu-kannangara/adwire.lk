@@ -1,0 +1,199 @@
+/* Compact 4x3 Grid Layout */
+body {
+    background-color: #f5f5f5;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin: 20px 0;
+    position: relative;
+    top: 6rem;
+    font-size: 1.7rem;
+    font-family: "Kanit", sans-serif;
+    font-weight:1300;
+}
+.dark h2{
+    color: white;
+}
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
+    position: relative;
+    top: 6rem;
+}
+
+.colcategory {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;
+    padding: 12px 5px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    height: 120px;
+}
+
+.colcategory img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 5px;
+    object-fit: contain;
+}
+
+.colcategory strong {
+    font-size: 15px;
+    color: #131212;
+    font-weight: normal;
+    font-weight: 500;
+    font-family: "Kanit", sans-serif;
+
+}
+/* Overlay */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 999;
+}
+
+/* Popup Card */
+.popup-card {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  z-index: 1000;
+  width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  animation: popupScale 0.25s ease;
+}
+
+/* Popup Content Grid */
+.properties-popup .popup-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* Section Titles */
+.properties-popup h6 {
+  grid-column: span 2;
+  margin: 10px 0 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Links */
+.popup-card a {
+  display: block;
+  width: 100%;
+  background: #f3f3f3;
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.popup-card a:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+/* Animation */
+@keyframes popupScale {
+  from {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .popup-card {
+    width: 90%;
+    padding: 16px;
+  }
+
+  .properties-popup .popup-content {
+    grid-template-columns: 1fr;
+  }
+
+  .properties-popup h6 {
+    grid-column: span 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .popup-card a {
+    font-size: 14px;
+    padding: 14px;
+  }
+}
+
+
+/* Responsive Adjustments */
+@media (min-width: 2200px) {
+   .category-grid, h2 {
+    top: 12rem;
+}
+
+h2{
+    font-size: 40px;
+}
+.category-grid {
+    max-width: 1000px;
+ 
+}
+
+.colcategory {
+    height: 150px;
+}
+.colcategory strong {
+    font-size: 21px;
+
+}
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .colcategory {
+        height: 100px;
+        padding: 8px 5px;
+    }
+    
+    .colcategory strong {
+        font-size: 14px;
+    }
+}

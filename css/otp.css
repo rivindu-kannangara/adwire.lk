@@ -1,0 +1,172 @@
+.otpcontainer{
+    padding: 12px 12px;
+}
+.otpform{
+    background: rgb(39, 38, 38);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);    
+    position: relative;
+    top: 5rem;
+    display: flex;
+    width: 100%;
+    
+}
+#imgpart{
+    width:50%;
+}
+img{
+    width: 90%;
+}
+.parts{
+    display: block;
+}
+
+#formpart{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+}
+.otpform label{
+    color: white;
+    text-align: center;    
+    position: relative;
+    font-size: 20px;
+    font-family: "Kanit", sans-serif;
+}
+.verifybtn{
+    padding: 6px 12px;
+    border: 0;
+    background-color: #64b63e;
+    color: white;
+    border-radius: 5px;
+    font-family: "Kanit", sans-serif;
+
+}
+
+.resendotp{
+    padding: 5.5px 5.5px;
+    color: rgb(244, 244, 244);
+    background-color: rgb(255, 133, 58);
+    border-radius: 5px;
+    font-family: "Kanit", sans-serif;
+    margin-left: 6px;
+}
+.otpnumber{
+    color: black;
+    padding: 6px 12px;
+    margin: 6px 0px;
+}
+
+.otp-inputs {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    font-family: "Kanit", sans-serif;
+}
+
+.otp-inputs input {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    text-align: center;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.otp-inputs input:focus {
+    border-color: #ff8400;
+}
+
+@media screen and (max-width:770px) {
+    .otpform label{
+        font-size: 16px;
+    }
+    #formpart{
+        left: 46%;
+    }
+    .otp-inputs input {
+        width: 30px;
+        height: 30px;
+        font-size: 24px;
+    }
+    .verifybtn{
+    padding: 4px 10px;
+    }
+
+    .resendotp{
+        padding: 4.5px 4.5px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    .otpform label{
+        font-size: 16px;
+    }
+    #formpart{
+        left: 0%;
+        width: 90%;
+        padding: 10px 10px;
+        background: rgb(39, 38, 38);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);        
+    }
+    .otp-inputs input {
+        width: 30px;
+        height: 30px;
+        font-size: 24px;
+    }
+    #imgpart{
+    display: none;
+    }
+    .verifybtn{
+    padding: 4px 8px;
+    font-size: 13px;
+    }
+
+    .resendotp{
+        padding: 4.5px 4.5px;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width:375px) {
+    .otpcontainer{
+        width: 100%;
+        padding: 0px 0px;
+    }
+    .otpform label{
+        font-size: 14px;
+    }
+    #formpart{
+        left: 0%;
+        width: 100%;
+        padding: 10px 10px;
+
+    }
+    .otp-inputs input {
+        width: 27px;
+        height: 27px;
+        font-size: 20px;
+    }
+}
+@media screen and (max-width:279px) {
+    .otpcontainer{
+        width: 100%;
+        padding: 0px 0px;
+    }
+    .otpform label{
+        font-size: 13px;
+    }
+    #formpart{
+        left: 0%;
+        width: 100%;
+        padding: 10px 10px;
+
+    }
+    .otp-inputs input {
+        width: 27px;
+        height: 27px;
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Faster+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Monoton&family=Righteous&family=Tilt+Warp&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    transition: 0.8s;
+  }
+.admin{
+    top: 8rem;
+    position: relative;
+    font-family: "Kanit", sans-serif;
+}
+
+
+.adminlogin{
+    top: 1rem;
+    position: relative;
+    background-repeat: no-repeat;
+    background-color: rgba(95, 93, 90, 0.906);
+    width: 50%;
+    border-radius: 5px;
+    top: 9rem;
+    height: 20rem;
+}
+
+input[type=text], select {
+  width: 90%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+label{
+    color: #ffffff;
+    font-family: "Kanit", sans-serif;
+}
+
+.form-group{
+    padding: 10px;
+}
+
+@media (max-width: 920px) {
+.adminlogin{
+    width: 80%;
+
+}
+  
+}
+
+@media (max-width: 520px) {
+.adminlogin{
+    width: 95%;
+
+}
+  
+}

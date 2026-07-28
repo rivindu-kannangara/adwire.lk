@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Faster+One&family=Monoton&family=Righteous&family=Tilt+Warp&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Faster+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Monoton&family=Righteous&family=Tilt+Warp&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    transition: 0.8s;
+  }
+
+.productpage{
+    width: 100%;
+    top: 6rem;
+    position: relative;
+    border: 1px;
+}
+.productname{
+    top: auto;
+    position: relative;
+    text-align: center;
+    font-size: auto;
+    font-family: "Tilt Warp", serif;
+}
+
+.productimg{
+ width: 100%;
+ width: 50%;
+ height: 50%;
+}
+
+.productimg img{
+   width: 50%;
+   left: 25%;
+   top: auto;
+   position: relative;
+
+}
+
+.description p{
+    color: black;
+    top: 3rem;
+    position: relative;
+}
